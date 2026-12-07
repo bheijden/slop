@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-07",
+  "scanned": 19661,
+  "days": 21,
+  "note": "Proposed by tools/pr-markers.mjs. Move a real agent into markers.json confirmed, anything else into rejected. This file is rewritten every run.",
+  "proposals": [
+    {
+      "footer": "start copilot original prompt",
+      "seen": 4,
+      "authors": 4,
+      "example": "<!-- START COPILOT ORIGINAL PROMPT -->"
+    }
+  ]
+}
