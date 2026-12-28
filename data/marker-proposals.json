@@ -1,0 +1,20 @@
+{
+  "generated": "2026-12-28",
+  "scanned": 19663,
+  "days": 21,
+  "note": "Proposed by tools/pr-markers.mjs. Move a real agent into markers.json confirmed, anything else into rejected. This file is rewritten every run.",
+  "proposals": [
+    {
+      "footer": "co-authored-by: openbot",
+      "seen": 3,
+      "authors": 3,
+      "example": "Co-authored-by: OpenBot <335604065+openbotgit[bot]@users.noreply.github.com>"
+    },
+    {
+      "footer": "co-authored-by: gemini 4 neon",
+      "seen": 3,
+      "authors": 2,
+      "example": "Co-authored-by: Gemini 4 Neon"
+    }
+  ]
+}
